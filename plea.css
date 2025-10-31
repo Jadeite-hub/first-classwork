@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background-color: aquamarine;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+main{
+    background-color: #ffb6a3;
+}
+.logo{
+    text-decoration: none;
+    cursor: default;
+    font-size: 30px;
+    font-weight: 700;
+    color: black;
+}
+.id{
+    text-decoration: none;
+    cursor: default;
+    color: blueviolet;
+    font-size: 20px;
+    font-weight: 500;
+}
+#hero{
+    height: 120vh;
+    display: flex;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 60px;
+    align-items: center;
+    justify-content: space-around;
+}
+#hero img{
+    background-color: #b76e79;
+    padding: 20px;
+    width: 250px;
+}
+.text{
+    width: 500px;
+}
+.text p{
+    line-height: 2;
+    color: #5c6b73;
+}
+.content{
+    display: flex;
+    background-color: aquamarine;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+@media screen and (max-width: 768px){
+    header{
+        flex: 50%;
+        max-width: 100%;
+    }
+    body{
+        background: palegoldenrod
+    }
+}
+@media(max-width: 768px){
+    .text h1{
+        color: grey;
+        font-size: 80px;
+    }
+}
+@media(max-width: 768px){
+    #hero{
+        display: block;
+        align-items: center;
+}
+}
+@media(max-width: 768px){
+    .text{
+        width: 200px;
+    }
+}
+@media(max-width: 768px){
+    .Contact{
+        padding-right: 150px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+}
+@media(max-width: 768px){
+    .skills{
+        padding-right: 45px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+}   
